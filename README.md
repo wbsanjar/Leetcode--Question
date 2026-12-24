@@ -63,6 +63,7 @@
 | [0097-interleaving-string](https://github.com/wbsanjar/Leetcode--Question/tree/master/0097-interleaving-string) |
 | [0115-distinct-subsequences](https://github.com/wbsanjar/Leetcode--Question/tree/master/0115-distinct-subsequences) |
 | [0118-pascals-triangle](https://github.com/wbsanjar/Leetcode--Question/tree/master/0118-pascals-triangle) |
+| [0119-pascals-triangle-ii](https://github.com/wbsanjar/Leetcode--Question/tree/master/0119-pascals-triangle-ii) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -132,6 +133,7 @@
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/wbsanjar/Leetcode--Question/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/wbsanjar/Leetcode--Question/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0118-pascals-triangle](https://github.com/wbsanjar/Leetcode--Question/tree/master/0118-pascals-triangle) |
+| [0119-pascals-triangle-ii](https://github.com/wbsanjar/Leetcode--Question/tree/master/0119-pascals-triangle-ii) |
 ## Matrix
 |  |
 | ------- |
